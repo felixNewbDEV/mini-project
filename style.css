@@ -100,3 +100,25 @@ header {
   align-items: center;
   padding: 8px 0;
 }
+
+.course__icon {
+  font-size: 80px;
+}
+
+.course__text {
+  padding: 20px;
+}
+
+.course__selection {
+  font-family: "Space Mono", monospace;
+  font-weight: bold;
+  color: #727892;
+  letter-spacing: 0.1px;
+}
+
+.course__title {
+ font-weight: 600;
+ font-size: 44px;
+ margin-left: 32px;
+ letter-spacing: 2px;
+}
